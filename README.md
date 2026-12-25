@@ -105,10 +105,13 @@ streamlit run app.py
 
 The application will open in your web browser.
 
-## 🌐 Live Application
+ ## 🌐 Live Application
 
-**DiseaseLens Website:** [Add your Streamlit app URL here]
+<https://diseaselens-ai.streamlit.app/>
 
+🚀 **[Launch DiseaseLens](https://diseaselens-ai.streamlit.app/)**
+
+Try the live DiseaseLens chatbot and chest X-ray classification application.
 ## 📁 Project Structure
 
 ```text
