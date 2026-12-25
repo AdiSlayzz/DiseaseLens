@@ -1,0 +1,5 @@
+
+streamlit==1.67.0
+torch==2.16.0
+transformers==5.27.1
+Pillow==13.0.0
