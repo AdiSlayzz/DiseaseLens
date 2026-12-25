@@ -4,8 +4,6 @@
 **An AI-powered educational application for chest X-ray classification and health-related information.**
 
 DiseaseLens is a Class 12 Artificial Intelligence Capstone Project developed using Python and Streamlit. It combines an interactive chatbot with an AI-based chest X-ray classification system to demonstrate how Artificial Intelligence can be applied in healthcare.
-# Deployed Link....-diseaselens ∙ main ∙ app.py
-
 
 
 ## 🚀 Project Overview
